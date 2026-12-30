@@ -1,0 +1,10 @@
+{
+  "name": "mzinga-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MZINGA AI - Your Business. Powered by Intelligence.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "express": "^4.21.2" },
+  "engines": { "node": ">=18" }
+}
